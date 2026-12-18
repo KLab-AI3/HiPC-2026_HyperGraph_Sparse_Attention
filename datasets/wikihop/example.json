@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fixture-001",
+    "query": "country of Harbor Museum",
+    "candidates": ["Aster", "Beryl", "Coral"],
+    "supports": [
+      "Harbor Museum is in Northport.",
+      "Northport is a city in Beryl."
+    ],
+    "answer": "Beryl"
+  },
+  {
+    "id": "fixture-002",
+    "query": "capital of the country where Lake Lab is located",
+    "candidates": ["Elm", "Oak"],
+    "supports": [
+      "Lake Lab is in the country of Pine.",
+      "The capital of Pine is Elm."
+    ],
+    "answer": "Elm"
+  }
+]
