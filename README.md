@@ -24,6 +24,25 @@ A sparse attention mask specifies which query and key blocks interact. It leaves
 
 The [method guide](docs/method.md) maps Algorithms 1–3 and Equations 4–11 to the source files.
 
+## Repository structure
+
+To follow a mask through the scheduler, start with [task formation](src/hipc_attention/planner.py), then see [hypergraph scheduling](src/hipc_attention/hypergraph.py) and [GPU execution](src/hipc_attention/triton_backend.py).
+
+| Directory | Contents |
+| --- | --- |
+| [`src/hipc_attention/`](src/hipc_attention/) | Block-CSR layouts, task profiling, hypergraph scheduling and execution with PyTorch or Triton |
+| [`models/`](models/) | Longformer, BigBird, Vision Longformer and RegionViT reference implementations with shared attention dispatch |
+| [`adapters/`](adapters/) | Model-specific interfaces for loading checkpoints, preparing inputs and running inference |
+| [`masks/`](masks/) | Three mask presets per model and a [layout generator](masks/export.py) |
+| [`datasets/`](datasets/) | Loaders and input formats for [WikiHop](datasets/wikihop/) and [ImageNet](datasets/imagenet/). Supply the evaluation data locally. |
+| [`configs/`](configs/) | Operator benchmark settings and [model configurations](configs/models/) |
+| [`benchmarks/`](benchmarks/) | [Operator benchmarks](benchmarks/operator.py), [end-to-end evaluation](benchmarks/model_eval.py), baselines and plotting scripts |
+| [`examples/`](examples/) | GPU examples for preset layouts and custom block masks |
+| [`tests/`](tests/) | Correctness tests for scheduling, attention outputs and model integration |
+| [`results/paper/`](results/paper/) | CSV tables transcribed from the paper |
+| [`docs/`](docs/) | Method and experiment guides, model instructions and figures from the paper |
+| [`.github/`](.github/) | Automated test workflow and templates for issues and pull requests |
+
 ## Run on a GPU
 
 Use Python 3.10 or newer on Linux with an NVIDIA Ampere or newer GPU. Install the CUDA build of [PyTorch](https://pytorch.org/get-started/locally/) and its compatible Triton package. The paper reports experiments on one NVIDIA A100 80 GB with PyTorch 2.1 and CUDA 12.1.
