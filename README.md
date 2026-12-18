@@ -97,9 +97,6 @@ The paper evaluates a single NVIDIA A100 80 GB GPU. Across the twelve fixed-size
 
 [Scaling, accuracy and decoding](docs/results.md) · [Reported data in CSV format](results/paper/README.md)
 
-## Scope
-
-This implementation is intended for static or reusable block layouts. Active blocks are fully visible except for padding beyond the specified token lengths. It does not implement within-block causal masking, attention dropout, multi-GPU placement or KV caching. A block mask alone cannot represent arbitrary token-level exceptions. Floating-point reduction order can change the last digits of a result.
 
 ## Citation
 
