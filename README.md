@@ -110,7 +110,7 @@ The paper evaluates a single NVIDIA A100 80 GB GPU. Across the twelve fixed-size
 }
 ```
 
-[BibTeX](citation.bib) · [CITATION.cff](CITATION.cff) · [Licensing status](LICENSE)
+[BibTeX](citation.bib)
 
 ## Acknowledgments
 
