@@ -1,0 +1,5 @@
+model,dataset,dense_percent,bsa_percent,ours_percent
+Longformer,WikiHop,72.3,75.0,75.0
+BigBird,WikiHop,72.4,75.9,75.9
+Vision Longformer,ImageNet,83.8,83.7,83.7
+RegionViT,ImageNet,82.8,83.2,83.2

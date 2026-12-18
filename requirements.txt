@@ -1,0 +1,2 @@
+# Preinstall a suitable PyTorch wheel for the target machine, then install this file.
+-e .[dev,plots]

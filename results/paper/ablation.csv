@@ -1,0 +1,13 @@
+model,input,bsa_ms,without_decomposition_ms,pairwise_ms,without_fused_accumulation_ms,full_ms
+Longformer,1K,1.116,0.820,0.780,0.500,0.415
+Longformer,3K,1.358,1.110,1.040,0.720,0.613
+Longformer,5K,1.451,1.070,0.980,0.730,0.631
+BigBird,1K,0.814,0.560,0.600,0.340,0.261
+BigBird,3K,1.257,0.820,0.920,0.480,0.362
+BigBird,5K,1.782,1.200,1.280,0.640,0.490
+Vision Longformer,128x128,0.146,0.132,0.123,0.116,0.108
+Vision Longformer,224x224,0.359,0.312,0.284,0.265,0.250
+Vision Longformer,384x384,0.615,0.520,0.468,0.430,0.405
+RegionViT,128x128,0.149,0.122,0.116,0.092,0.083
+RegionViT,224x224,0.299,0.242,0.226,0.172,0.151
+RegionViT,384x384,0.608,0.465,0.410,0.250,0.202

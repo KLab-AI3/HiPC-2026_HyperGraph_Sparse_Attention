@@ -1,0 +1,5 @@
+model,input,planning_ms,saving_ms_per_inference,inferences_to_amortize
+Longformer,1K,1.32,0.701,2
+BigBird,1K,1.63,0.553,3
+Vision Longformer,224x224,0.67,0.109,7
+RegionViT,224x224,0.70,0.148,5

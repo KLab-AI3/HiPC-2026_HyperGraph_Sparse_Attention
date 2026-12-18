@@ -1,0 +1,9 @@
+{
+  "block": 32, "dim": 64, "batch": 1, "heads": 8, "seed": 17,
+  "warmup": 10, "repeats": 100,
+  "scheduler": {"slots": 16, "light_degree": 4, "max_fused": 2, "splits": [2,4,8]},
+  "workloads": {
+    "longformer": [1024,3072,5120], "bigbird": [1024,3072,5120],
+    "vision_longformer": [128,224,384], "regionvit": [128,224,384]
+  }
+}

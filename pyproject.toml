@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hipc-hypergraph-attention"
+version = "0.1.0"
+description = "Hypergraph-guided scheduling for block-sparse attention on a single GPU"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+keywords = ["sparse attention", "hypergraph", "gpu scheduling", "HiPC"]
+
+[project.urls]
+Repository = "https://github.com/KLab-AI3/HiPC-2026_HyperGraph_Sparse_Attention"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.8", "build>=1.0"]
+plots = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["cuda: requires CUDA hardware and Triton"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

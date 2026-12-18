@@ -1,0 +1,5 @@
+template,shapes,average_task_ms,average_profiling_ms_per_shape,total_s
+single,432,0.0217,3.18,1.37
+partial,624,0.0264,3.86,2.41
+fused,1152,0.0358,5.27,6.07
+reduce,288,0.0096,1.74,0.51

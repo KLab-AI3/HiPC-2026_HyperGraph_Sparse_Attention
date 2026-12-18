@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the HiPC 2026 paper when using this implementation."
+title: "Hypergraph-Guided Block-Sparse Attention"
+type: software
+authors:
+  - family-names: Li
+    given-names: Changxin
+  - family-names: Kuppannagari
+    given-names: Sanmukh
+repository-code: "https://github.com/KLab-AI3/HiPC-2026_HyperGraph_Sparse_Attention"
+preferred-citation:
+  type: conference-paper
+  title: "Achieving Efficient Block-Sparse Attention on GPUs with Hypergraph-Guided Scheduling"
+  authors:
+    - family-names: Li
+      given-names: Changxin
+    - family-names: Kuppannagari
+      given-names: Sanmukh
+  year: 2026
+  collection-title: "IEEE International Conference on High Performance Computing, Data, and Analytics (HiPC)"
