@@ -8,8 +8,6 @@ Case Western Reserve University · HiPC 2026
 
 A sparse attention mask specifies which query and key blocks interact. It leaves open how much work each GPU thread block should perform, which tasks should run close together, and how to combine partial outputs. This project uses a weighted hypergraph to make those decisions while preserving the input mask and the softmax normalization of every query.
 
-> **Implementation status**  
-> This repository contains a single-device reference implementation reconstructed from the paper. It includes a PyTorch executor and a forward-only Triton backend. The original experimental kernels, device profiles, trained checkpoints and raw timing logs are unavailable in this release. The reported paper results below are separate from measurements made with this code.
 
 ## How the schedule works
 
