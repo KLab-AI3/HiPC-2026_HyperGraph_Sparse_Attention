@@ -1,6 +1,6 @@
-# Hypergraph-Guided Block-Sparse Attention
+# Achieving Efficient Block-Sparse Attention on GPUs with Hypergraph-Guided Scheduling
 
-**Achieving Efficient Block-Sparse Attention on GPUs with Hypergraph-Guided Scheduling**  
+ 
 [Changxin Li](mailto:cxl1492@case.edu) and [Sanmukh Kuppannagari](mailto:sanmukh.kuppannagari@case.edu)  
 Case Western Reserve University · HiPC 2026
 
