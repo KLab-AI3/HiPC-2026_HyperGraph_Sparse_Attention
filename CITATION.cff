@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the HiPC 2026 paper when using this implementation."
-title: "Hypergraph-Guided Block-Sparse Attention"
+title: "Achieving Efficient Block-Sparse Attention on GPUs with Hypergraph-Guided Scheduling"
 type: software
 authors:
   - family-names: Li
