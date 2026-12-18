@@ -41,31 +41,6 @@ The [GPU example](examples/gpu.py) profiles task shapes, schedules a fixed mask,
 
 The mask below has three query block rows and six K/V blocks. A 1 selects all valid tokens in the corresponding block. The second row interacts with all six blocks and is considered for splitting if its profiled cost warrants it.
 
-```python
-import torch
-from hipc_attention import BlockCSR, Config, prepare, profile, schedule
-
-layout = BlockCSR.from_mask(
-    [[1, 1, 0, 0, 0, 0],
-     [1, 1, 1, 1, 1, 1],
-     [0, 0, 0, 0, 0, 1]],
-    bq=32, bk=32,
-)
-q, k, v = [
-    torch.randn(1, 8, n, 64, device="cuda", dtype=torch.float16)
-    for n in (layout.nq, layout.nk, layout.nk)
-]
-
-cfg = Config(slots=16, splits=(2, 4, 8))
-costs = profile(layout, q, k, v, config=cfg, backend="triton",
-                cache="profiles/device.json")
-plan = schedule(layout, costs, cfg)
-forward = prepare(plan, q, k, v, backend="triton")
-with torch.inference_mode():
-    out = forward(q, k, v)  # [1, 8, 96, 64]
-print(plan.summary())
-```
-
 Inputs are contiguous fp16 or bf16 tensors in batch, head, token and channel order. The two block sizes and the query/key and value widths can each be 16, 32, 64 or 128. The same block mask applies to all batch items and heads.
 
 For larger layouts, use [BlockCSR](src/hipc_attention/layout.py) with existing row pointers and column indices, or pass lists of interacting K/V blocks to `BlockCSR.from_rows`. See [profiling and dispatch](docs/method.md#profiling-and-dispatch) for cache keys and resource fields.
