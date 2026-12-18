@@ -113,7 +113,7 @@ This implementation is intended for static or reusable block layouts. Active blo
 }
 ```
 
-[BibTeX](citation.bib) · [CITATION.cff](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Licensing status](LICENSE)
+[BibTeX](citation.bib) · [CITATION.cff](CITATION.cff) · [Licensing status](LICENSE)
 
 ## Acknowledgments
 
